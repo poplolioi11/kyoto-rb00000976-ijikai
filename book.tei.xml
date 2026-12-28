@@ -1,0 +1,825 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《醫事解》（京都大學富士川文庫 RB00000976，寫本） / Ijikai — A Japanese Manuscript on the Practice of Medicine</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-28</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『医事解』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00000976 小笠原玄俊著（據館目），抄年未詳</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p1"/>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p2"/>
+        <lb n="002R01"/>
+        <seg type="column" xml:id="u002R01">醫事解　小笠原玄俊</seg>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p3"/>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p4"/>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">医事解自序</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">東洞先生復古〔ヲ〕以自己之業トシ医事〔ヲ〕明〔ニ〕〖メ〗</seg>
+        <lb n="004L03"/>
+        <seg type="column" xml:id="u004L03">大〔ニ〕海内〔ニ〕弘リ始〔テ〕天下之眼目〔ヲ〕開ト〖虽〗片境末〔〻〕</seg>
+        <lb n="004L04"/>
+        <seg type="column" xml:id="u004L04">其澤〔ヲ〕蒙〔ラ〕ズ古方氏〔ヲ〕畏怖〖メ〗治療〔ヲ〕肯〔ニセ〕〖ス〗</seg>
+        <lb n="004L05"/>
+        <seg type="column" xml:id="u004L05">〖動〗スレハ庸医〔ニ〕託〖メ〗其病ヒ不愈終〔ニ〕非命〔ヲ〕遂〔ル〕</seg>
+        <lb n="004L06"/>
+        <seg type="column" xml:id="u004L06">モノ數多アリ余也如斯ナルヲ見ルニ忍ズ乃爲</seg>
+        <lb n="004L07"/>
+        <seg type="column" xml:id="u004L07">メニ其書〔ヲ〕述〔テ〕以俗之惑〔ヲ〕解〖ン〗ヿ爾ト云</seg>
+        <lb n="004L08"/>
+        <seg type="column" xml:id="u004L08">文政八乙酉仲夏望日</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p5"/>
+        <lb n="005R01"/>
+        <seg type="column" xml:id="u005R01">會藩小笠原玄俊</seg>
+        <lb n="005R02"/>
+        <seg type="column" xml:id="u005R02">源經照題</seg>
+        <lb n="005L01"/>
+        <seg type="column" xml:id="u005L01">一段</seg>
+        <lb n="005L02"/>
+        <seg type="column" xml:id="u005L02">医事解</seg>
+        <lb n="005L03"/>
+        <seg type="column" xml:id="u005L03">一書〔ニ〕曰若〔シ〕藥不瞑眩厥疾弗〔レ〕〖瘳〗周官曰医師</seg>
+        <lb n="005L04"/>
+        <seg type="column" xml:id="u005L04">掌〔二〕医之政令〔一〕聚毒藥共〔二〕医事〔一〕イヘリ由是觀之</seg>
+        <lb n="005L05"/>
+        <seg type="column" xml:id="u005L05">藥毒也而病毒也藥毒而攻〔二〕病毒〔一〕所以瞑眩者</seg>
+        <lb n="005L06"/>
+        <seg type="column" xml:id="u005L06">昔周公置〔二〕医職〔一〕玉フヿ四〔ツ〕曰食医曰疾医曰瘍</seg>
+        <lb n="005L07"/>
+        <seg type="column" xml:id="u005L07">医曰獸医〔ト〕此四〔ツ〕ナリ攻〔レ〕疾之具則藥皆毒〔ニ〖メ〗〕疾</seg>
+        <lb n="005L08"/>
+        <seg type="column" xml:id="u005L08">医之司ナリ養精之備則有毒無毒ヲ辨〔〖メ〗〕食医〔之〕</seg>
+        <lb n="005L09"/>
+        <seg type="column" xml:id="u005L09">職ナリ食〔ハ〕常〖又〗疾〔ハ〕変〔ナリ〕常ト変ト混〖メ〗一スベカラズ</seg>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p6"/>
+        <lb n="006R01"/>
+        <seg type="column" xml:id="u006R01">是以養其生者隨〔三〕其所〔二〕好惡〔一〕攻其疾者不</seg>
+        <lb n="006R02"/>
+        <seg type="column" xml:id="u006R02">〔レ〕避〔二〕其所〔二〕好惡〔一〕ナリ故食医ノ道ハ其精養フヲ主〔ル〕</seg>
+        <lb n="006R03"/>
+        <seg type="column" xml:id="u006R03">ユヘニ有毒無毒〔ヲ〕撰テ其好惡スル所〔ニ〕隨〔フ〕ナリ疾医</seg>
+        <lb n="006R04"/>
+        <seg type="column" xml:id="u006R04">之道ハ其疾〔ヲ〕攻〔ル〕ヿ〔ヲ〕主〔ル〕ユヘニ藥皆毒〔ニ〖メ〗〕其好惡〔スル〕</seg>
+        <lb n="006R05"/>
+        <seg type="column" xml:id="u006R05">所〔ヲ〕避〔ケ〕サルナリ而〔ニ〕医タル者之〔ヲ〕弁〔〖ニ〗〕セズ混〔〖メ〗〕一〔ト〕ス</seg>
+        <lb n="006R06"/>
+        <seg type="column" xml:id="u006R06">疾医道ノ絶タル所以ナリ悲哉吾東洞先生</seg>
+        <lb n="006R07"/>
+        <seg type="column" xml:id="u006R07">嘗醫家ノ別〔レ〕タルヿヲ論〔〖メ〗〕曰古昔医者三アリ</seg>
+        <lb n="006R08"/>
+        <seg type="column" xml:id="u006R08">曰疾医曰陰陽医曰仙家医是ナリ周禮〔ニ〕所</seg>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">謂疾醫〔ハ〕病毒ノ所在〔ヲ〕見定〔メ〕其毒〔ニ〕方ヲ處〔ツケ〕テ</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">病毒〔ヲ〕取去ユヘ諸疾苦尽〔ク〕治〔〖フ〗〕扁鵲仲景ノスル処</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">是ナリ陰陽醫〔ハ〕不〔レ〕視〔二〕病之所在〔一〕〔ヲ〕唯陰陽五行</seg>
+        <lb n="006L04"/>
+        <seg type="column" xml:id="u006L04">相生相尅經絡等〔ヲ〕以病〔ヲ〕論〔ス〕皆臆見ユヘ手〔ニ〕</seg>
+        <lb n="006L05"/>
+        <seg type="column" xml:id="u006L05">取〔テ〕治〔スル〕ヿアタワズ漢ノ太倉公是ナリ仙家医</seg>
+        <lb n="006L06"/>
+        <seg type="column" xml:id="u006L06">〖気〗〔ヲ〕煉〔リ〕或ハ煉丹〔ヲ〕服〔シ〕人〔ヲ〕〖メ〗造化〔ニ〕ヒトシクセ〖シ〗</seg>
+        <lb n="006L07"/>
+        <seg type="column" xml:id="u006L07">ヿヲ学フユヘ行フ人スクナ〖ク〗〖吾〗亦スクナシ葛洪</seg>
+        <lb n="006L08"/>
+        <seg type="column" xml:id="u006L08">陶弘景孫思邈等是ナリ夫〔レ〕疾医ハ万病唯</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">一毒ト云ヿヲ疑〖ナリ〗會得シ其ノ藥方〔ニ〕テ其病</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">毒解スルト云ヿヲ心〔ニ〕覚ルユヘ病治セサルヿナシ</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">陰陽医〔ハ〕五臓六腑陰陽五行相生相尅ノヿヲ</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">書籍〔ニ〕テ見覚理ヲ以〔テ〕病ヲ論〔シ〕手〔ニ〕覚ルヿナ〖リ〗</seg>
+        <lb n="007R05"/>
+        <seg type="column" xml:id="u007R05">臆見〔ニ〕テスルユヘ却〔テ〕其術ヲナシヤスキ樣〔ニ〕ハアレド實〔ニ〕</seg>
+        <lb n="007R06"/>
+        <seg type="column" xml:id="u007R06">病〔ヲ〕治〔ル〕ヿアタハズ其陰陽医サヘ病ヲ治〔ル〕ヿアタハサ</seg>
+        <lb n="007R07"/>
+        <seg type="column" xml:id="u007R07">ル〔ニ〕陶弘景孫思邈ノ類專〔ラ〕仙家ノ術〔ヲ〕学ヒ</seg>
+        <lb n="007R08"/>
+        <seg type="column" xml:id="u007R08">彼陰陽医〔ニ〕仙家ノ方ヲ混〔ジ〕タリ是ヲ今ノ</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">医中〖眞〗ノ醫〔ト〕尊信スルユヘ</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">イヨ〳〵扁鵲仲景ノ道絶〔ヘ〕其後一書一人疾</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">醫ノ道ヲ論スルヿヲ聞カズ其根元漢ノ太倉公</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">ナレバ既〔ニ〕二千餘年道絶タリ嗚呼悲哉天下</seg>
+        <lb n="007L05"/>
+        <seg type="column" xml:id="u007L05">人民ノ疾〔ニ〕苦〔ム〕ヿ醫道ノ絶タルヲ知〔〖シ〗〕トナラバ古文</seg>
+        <lb n="007L06"/>
+        <seg type="column" xml:id="u007L06">辞ヲ学〔テ〕其得失〔ヲ〕考ヘシト云云</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">二段</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">一聖人既〔ニ〕没〔〖メ〗〕大道乖〔リ〕矣七十子已〔ニ〕死〔〖メ〗〕大道裂〔リ〕</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">矣〔ト〕イヘリ春秋戰國之際〔〖メ〗〕ニ當〔テ〕聖人之</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">大道天下國家〔ト〕共分崩離析セリト豈〔ニ〕命〔ト〕</seg>
+        <lb n="008R05"/>
+        <seg type="column" xml:id="u008R05">數〔ト〕ナラザルヿヲ得ンヤ鳴呼聖人ノ大道スラ</seg>
+        <lb n="008R06"/>
+        <seg type="column" xml:id="u008R06">猶且ツ然リ況ヤ小道醫之術タル〔ニ〕於〔テヲ〕ヤ</seg>
+        <lb n="008R07"/>
+        <seg type="column" xml:id="u008R07">世之無〔二〕聖人〔一〕ヤ久シ矣我正ヲ取所ナシ鳴呼我</seg>
+        <lb n="008R08"/>
+        <seg type="column" xml:id="u008R08">正ヲ聖人之道〔ニ〕取〔ル〕ヿアタハザル時ハ我其〔〖ル〗〕徴〔ヲ〕聖人</seg>
+        <lb n="008R09"/>
+        <seg type="column" xml:id="u008R09">ノ言〔ニ〕取〔ラ〕ズンバ不可有苟〔モ〕徴〔ヲ〕聖人之言〔ニ〕取〔ラサルトキハ〕</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">言皆之〔ヲ〕己〔カ〕臆度〔ニ〕取〔ラ〕サルヿヲエズ事亦然リ於〔レ〕是</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">ヤ聖人ノ道將〔ニ〕地〖隨〗〖ン〗トス医ハ道タルモ亦然リ</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">苟〔ク〕モ徴〔ヲ〕仲景氏ノ言取〔ラ〕ザル時ハ言皆之〔ヲ〕</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">己〔カ〕臆度〔ニ〕取〔ラ〕ザルヿヲエズ事亦然リ夫〔レ〕言</seg>
+        <lb n="008L05"/>
+        <seg type="column" xml:id="u008L05">者法ナリ事者方ナリ素問〔〖△〗〖程〗子曰素問蓋春秋戰国ノ文字〖非〗上世之書矣以時代體制乃不可掩爾〕九霊ノ説〔レ〕医ヤ理</seg>
+        <lb n="008L06"/>
+        <seg type="column" xml:id="u008L06">ナリ本草ノ説〔レ〕治ヤ妄ナリ妄〔ト〕理〔ト〕ハ君子ハ不〔レ〕〖依〗故</seg>
+        <lb n="008L07"/>
+        <seg type="column" xml:id="u008L07">彼ノ書ノ醫〔ヲ〕説クヤ其〔レ〕之ヲ炎黄氏之遺〔ヲ〕十〔カ〕</seg>
+        <lb n="008L08"/>
+        <seg type="column" xml:id="u008L08">二〔ヲ〕存ストイフトキハ可ナリ之〔ヲ〕炎黄氏ノ道</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p9"/>
+        <lb n="009R01"/>
+        <seg type="column" xml:id="u009R01">ト云時ハ惑ナリ故〔ニ〕彼ノ書ノ如〔キ〕又方法ノ言可〔キ〕無</seg>
+        <lb n="009R02"/>
+        <seg type="column" xml:id="u009R02">トキハ後世ノ方法アルヤ苟之ヲ妄〔ト〕惑〔ト〕ニ取〔ラ〕サル</seg>
+        <lb n="009R03"/>
+        <seg type="column" xml:id="u009R03">時ハ之〔ヲ〕己〔カ〕臆度〔ニ〕取〔ラ〕サルヿヲエズ仲景氏没</seg>
+        <lb n="009R04"/>
+        <seg type="column" xml:id="u009R04">後天下古今ノ医〔ヲ〕ナスモノ〖滔〗々〔ト〕〖メ〗皆是ナリ所謂</seg>
+        <lb n="009R05"/>
+        <seg type="column" xml:id="u009R05">晋後ノ医者偽統ナルヲヤ故我〔カ〕先師東洞先生</seg>
+        <lb n="009R06"/>
+        <seg type="column" xml:id="u009R06">獨徴〔ヲ〕仲景氏ノ方法〔ニ〕取〔リ〕以二千年來天下</seg>
+        <lb n="009R07"/>
+        <seg type="column" xml:id="u009R07">古今人ノ眼目〔ヲ〕開タルモノナリ鳴呼先生ノ卓</seg>
+        <lb n="009R08"/>
+        <seg type="column" xml:id="u009R08">見亦偉ナラザランヤ</seg>
+        <lb n="009L01"/>
+        <seg type="column" xml:id="u009L01">三段</seg>
+        <lb n="009L02"/>
+        <seg type="column" xml:id="u009L02">一言者本草之書ノ出ヤ陰陽服餌之言</seg>
+        <lb n="009L03"/>
+        <seg type="column" xml:id="u009L03">ナリ陶弘景之〔ヲ〕羽〔シ〕之〔ヲ〕鏃〔シ〕深ク天下〖古〗今ノ</seg>
+        <lb n="009L04"/>
+        <seg type="column" xml:id="u009L04">医之肺腑〔ニ〕入〔ル〕陶實之〖カ〗〖𥏹〗矢タリ夫〔レ〕晋</seg>
+        <lb n="009L05"/>
+        <seg type="column" xml:id="u009L05">唐以降ノ医タルヤ蓋〔シ〕二家ノ言〔ヲ〕以別〔ニ〕医</seg>
+        <lb n="009L06"/>
+        <seg type="column" xml:id="u009L06">ノ方法〔ヲ〕立テタルモノナリ故〔ニ〕其方法タルヤ服</seg>
+        <lb n="009L07"/>
+        <seg type="column" xml:id="u009L07">餌家〔ニ〕ユカサル〔トキハ〕陰陽家〔ニ〕ユク又何ノ醫治</seg>
+        <lb n="009L08"/>
+        <seg type="column" xml:id="u009L08">之有〔ラン〕仲景ノ方法於〔レ〕是乎亡〔ヒ〕タリ又何</seg>
+        <lb n="009L09"/>
+        <seg type="column" xml:id="u009L09">ノ徴〔カ〕之セン鳴呼藥〔ノ〕徴アルヤ二千年來始先</seg>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p10"/>
+        <lb n="010R01"/>
+        <seg type="column" xml:id="u010R01">師ノ擧アリ鳴呼天下古今別〔ニ〕其人アルヤ</seg>
+        <lb n="010R02"/>
+        <seg type="column" xml:id="u010R02">四段</seg>
+        <lb n="010R03"/>
+        <seg type="column" xml:id="u010R03">一晋唐以降之方ノ存スルヤ肘后方ノ若</seg>
+        <lb n="010R04"/>
+        <seg type="column" xml:id="u010R04">アリ千金方ノ若アリ外臺秘要ノ若アリ其方</seg>
+        <lb n="010R05"/>
+        <seg type="column" xml:id="u010R05">數千〔ニ〕垂〔ナン〖〻〗〕トス今之〔ヲ〕取ント欲〖メ〗之ヲ其法</seg>
+        <lb n="010R06"/>
+        <seg type="column" xml:id="u010R06">ニ徴スルニ一モ之ヲ其法〔ニ〕徴スヘキノ方ナシ何其</seg>
+        <lb n="010R07"/>
+        <seg type="column" xml:id="u010R07">〔レ〕一モ之ヲ其法〔ニ〕徴スヘキノ方ナキヤ藥〔ノ〕之ヲ</seg>
+        <lb n="010R08"/>
+        <seg type="column" xml:id="u010R08">其證〔ニ〕徴スヘキノ方ナキナリ藥〔〖ノ〗〕之ヲ其證〔ニ〕徴ス</seg>
+        <lb n="010R09"/>
+        <seg type="column" xml:id="u010R09">ヘキノ方ナキ〖時〗ハ方ヲ之〔ヲ〕其證〔ニ〕對スヘキノ法</seg>
+        <lb n="010L01"/>
+        <seg type="column" xml:id="u010L01">ナキ〖也〗方之其證〔ニ〕對ザル〔トキハ〕病何〔ヲ〕以治セン</seg>
+        <lb n="010L02"/>
+        <seg type="column" xml:id="u010L02">哉苟〔モ〕其方〔ヲ〕施〔〖シ〗〕之ヲ治〔ト〕謂モノ〔〖ハ〗〕偶中〔ニ〕非</seg>
+        <lb n="010L03"/>
+        <seg type="column" xml:id="u010L03">サレバ病自愈ルノ時〔ト〕毒自静〖マ〗ルノ時ナリ医</seg>
+        <lb n="010L04"/>
+        <seg type="column" xml:id="u010L04">人其〔レ〕眼ヲ此〔ニ〕著ル〔トキ〕ハ疾医之道明々察</seg>
+        <lb n="010L05"/>
+        <seg type="column" xml:id="u010L05">々トナランカシ</seg>
+        <lb n="010L06"/>
+        <seg type="column" xml:id="u010L06">五段</seg>
+        <lb n="010L07"/>
+        <seg type="column" xml:id="u010L07">一王叔和嘗〔テ〕仲景之書ヲ撰次スト云未〔タ〕其</seg>
+        <lb n="010L08"/>
+        <seg type="column" xml:id="u010L08">是否ヲ知ズ蓋〔シ〕所謂撰者仲景ノ方法ヲ</seg>
+        <lb n="010L09"/>
+        <seg type="column" xml:id="u010L09">己〔カ〕臆度〔ニ〕撰擇スル者ナリ所謂次ハ〔者〕自家ノ方法</seg>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p11"/>
+        <lb n="011R01"/>
+        <seg type="column" xml:id="u011R01">ヲ仲景之書〔ニ〕相〔ヒ〕次〔ル〕者ナリ是傷寒雜病論ノ</seg>
+        <lb n="011R02"/>
+        <seg type="column" xml:id="u011R02">〖撹〗入附會スルユイニナリ隋唐ノ医ノ辨別分析スル</seg>
+        <lb n="011R03"/>
+        <seg type="column" xml:id="u011R03">ヿ不能ユイニ〖之〗葛洪〔カ〕肘后方作ルヤ孫思邈〔カ〕千金</seg>
+        <lb n="011R04"/>
+        <seg type="column" xml:id="u011R04">方〔ヲ〕著ヤ王燾〔カ〕外臺秘要ヲ輯ルヤ皆之〔ヲ〕仲景</seg>
+        <lb n="011R05"/>
+        <seg type="column" xml:id="u011R05">氏〔ニ〕取ルヿ〔ヲ〕ヤ不〔〖メ〗レ〕知之ヲ叔和氏〔ニ〕取ル傷寒雜病</seg>
+        <lb n="011R06"/>
+        <seg type="column" xml:id="u011R06">論ノ不〔レ〕顕ヤ職〔ト〕〖メ〗是〔ニ〕由ル天下ノ医タル者仲景氏</seg>
+        <lb n="011R07"/>
+        <seg type="column" xml:id="u011R07">之方法ヲ三子者ノ書〔ニ〕視ヿヲ知而未〔タ〕嘗能〔ク〕仲</seg>
+        <lb n="011R08"/>
+        <seg type="column" xml:id="u011R08">景氏之真面目ヲ傷寒雜病論〔ニ〕視〔ル〕ヿヲ知〔ザル〕</seg>
+        <lb n="011L01"/>
+        <seg type="column" xml:id="u011L01">ヿ尚〔ヒ〕哉趙宋之時〔ニ〕至〔リ〕一本〔ヲ〕御府〔ニ〕藏セリ天下ノ</seg>
+        <lb n="011L02"/>
+        <seg type="column" xml:id="u011L02">医タル者未〔タ〕嘗〔テ〕能〔ク〕仲景氏ノ方法アルヿヲ不知</seg>
+        <lb n="011L03"/>
+        <seg type="column" xml:id="u011L03">故未〔タ〕能〔ク〕仲景氏之何等タル者ヲ知ズ此時〔ニ〕當〔テ〕</seg>
+        <lb n="011L04"/>
+        <seg type="column" xml:id="u011L04">天下ノ医タルモノ仲景氏ノ言ノ一二存ルヿ有ルヿヲ</seg>
+        <lb n="011L05"/>
+        <seg type="column" xml:id="u011L05">知而未〔タ〕嘗能〔ク〕仲景氏ノ方法ノ全然〔ト〕〖メ〗存ルヿ有</seg>
+        <lb n="011L06"/>
+        <seg type="column" xml:id="u011L06">ヿヲ不知又未〔タ〕嘗能〔ク〕仲景氏ノ醫〔ハ〕古之疾医ノ</seg>
+        <lb n="011L07"/>
+        <seg type="column" xml:id="u011L07">遺タルヿヲ不知又其時〔ニ〕當〔テ〕天下ノ医タル者別</seg>
+        <lb n="011L08"/>
+        <seg type="column" xml:id="u011L08">ニ医道ヲ己〔カ〕臆度〔ニ〕立〔テ〕リ是汗牛充棟ノ書之起</seg>
+        <pb n="012" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p12"/>
+        <lb n="012R01"/>
+        <seg type="column" xml:id="u012R01">ルユイニナリ鳴呼仲景氏之顕〔レ〕〖ザ〗ル時〔ニ〕當〔テ〕而別</seg>
+        <lb n="012R02"/>
+        <seg type="column" xml:id="u012R02">医道ヲ立〔ル〕ト云者〔ハ〕則之〔ヲ〕己臆度取〔ラ〕ザルヿヲエズ開</seg>
+        <lb n="012R03"/>
+        <seg type="column" xml:id="u012R03">宝治平之際〔〖メ〗〕ニ至〔リ〕テ仲景氏之書ノ再出ヤ</seg>
+        <lb n="012R04"/>
+        <seg type="column" xml:id="u012R04">摹印彫版天下〔ニ〕頒〔チ〕行ル於是天下ノ医タル者</seg>
+        <lb n="012R05"/>
+        <seg type="column" xml:id="u012R05">仲景氏之方法アルヿヲ知ト〖虽〗〔モ〕仲景氏ノ書ヲ</seg>
+        <lb n="012R06"/>
+        <seg type="column" xml:id="u012R06">視〔ル〕ヿ〔モ〕亦猶己〔カ〕臆度ノ医道ノ如〔シ〕我今林〔カ〕校正</seg>
+        <lb n="012R07"/>
+        <seg type="column" xml:id="u012R07">成〔カ〕註解〔ニ〕於テ見〔レ〕之於〔レ〕是仲景氏之方法ト</seg>
+        <lb n="012R08"/>
+        <seg type="column" xml:id="u012R08">趙宋氏之医道トハ混淆〔〖メ〗〕涇渭不〔レ〕分淄〖澠〗不</seg>
+        <lb n="012L01"/>
+        <seg type="column" xml:id="u012L01">〔レ〕弁遂〔ニ〕今之医流〔ニ〕至〔ル〕ト知〔レ〕タリ仲景之書ハ古之疾</seg>
+        <lb n="012L02"/>
+        <seg type="column" xml:id="u012L02">医之遺ナリ天下古今知〔レ〕之者鮮〔シ〕其〔〖カ〗〕之ヲ不知故</seg>
+        <lb n="012L03"/>
+        <seg type="column" xml:id="u012L03">人々異説アリ或素霊〔ヲ〕以仲景ノ書〔ヲ〕解〔ク〕モノ有〔リ〕</seg>
+        <lb n="012L04"/>
+        <seg type="column" xml:id="u012L04">或晋唐医学〔ヲ〕以仲景ノ書〔ヲ〕説〔ク〕モノアリ近世</seg>
+        <lb n="012L05"/>
+        <seg type="column" xml:id="u012L05">或名〔ト〕數〔ト〕ヲ以仲景ノ書〔ヲ〕解〔ク〕者アリ或己〔カ〕臆</seg>
+        <lb n="012L06"/>
+        <seg type="column" xml:id="u012L06">ヲ取〔テ〕仲景ノ書ヲ弁スル者アリ要〔レ〕之又仲景ノ</seg>
+        <lb n="012L07"/>
+        <seg type="column" xml:id="u012L07">真面目ヲ不〔レ〕知者ナリ苟仲景ノ真面目ヲ知〔ン〕</seg>
+        <lb n="012L08"/>
+        <seg type="column" xml:id="u012L08">ト欲セハ請〔フ〕仲景之方法〔ニ〕達而後之ヲ今日日用</seg>
+        <pb n="013" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p13"/>
+        <lb n="013R01"/>
+        <seg type="column" xml:id="u013R01">事實〔ニ〕施スニ在〔ル〕而已</seg>
+        <lb n="013R02"/>
+        <seg type="column" xml:id="u013R02">六段</seg>
+        <lb n="013R03"/>
+        <seg type="column" xml:id="u013R03">一琴山嘗門徒ノ爲〔メ〕ニ傷寒論〔ヲ〕講ズ聽者</seg>
+        <lb n="013R04"/>
+        <seg type="column" xml:id="u013R04">百餘人曰余〔カ〕傷寒論ヲ講スルヤ一一徴〔ヲ〕</seg>
+        <lb n="013R05"/>
+        <seg type="column" xml:id="u013R05">仲景之規則〔ニ〕取一一徴ヲ仲景ノ方〔ニ〕取一々徴</seg>
+        <lb n="013R06"/>
+        <seg type="column" xml:id="u013R06">ヲ仲景ノ法〔ニ〕取一々徴ヲ六経史子〔ニ〕取一々徴ヲ</seg>
+        <lb n="013R07"/>
+        <seg type="column" xml:id="u013R07">両漢以上ノ書〔ニ〕取一々徴ヲ其書其篇其人</seg>
+        <lb n="013R08"/>
+        <seg type="column" xml:id="u013R08">其言〔ニ〕取以其事實〔ヲ〕示セリ於〔〖レ〗〕是門徒〔ニ〕謂</seg>
+        <lb n="013R09"/>
+        <seg type="column" xml:id="u013R09">曰仲景氏ノ方法ハ古之疾医ノ遺ナリ苟聖</seg>
+        <lb n="013L01"/>
+        <seg type="column" xml:id="u013L01">人制作ノ手ヲ経スンバ安〔〖ソ〗〕能〔ク〕此ノ方法アランヤ</seg>
+        <lb n="013L02"/>
+        <seg type="column" xml:id="u013L02">故其道ヤ正其方ヤ正其法ヤ正其術ヤ正</seg>
+        <lb n="013L03"/>
+        <seg type="column" xml:id="u013L03">ナル所ノ者ナシ其不正ナルモノ有〔レ〕之此後人ノ〖挽〗</seg>
+        <lb n="013L04"/>
+        <seg type="column" xml:id="u013L04">入タリ今ノ医タル者不〔レ〕然仲景氏之方法之</seg>
+        <lb n="013L05"/>
+        <seg type="column" xml:id="u013L05">正〔ヲ〕執ルヿヲ不知仲景氏之治術ノ正〔ヲ〕学フ</seg>
+        <lb n="013L06"/>
+        <seg type="column" xml:id="u013L06">ヿヲ不知此反正之徒ナリ今其反正ノ方法治</seg>
+        <lb n="013L07"/>
+        <seg type="column" xml:id="u013L07">術ヲ取〔テ〕以此〔ヲ〕君〔ト〕親〔ト〕ニ奉ルモノハ不忠之臣之不</seg>
+        <lb n="013L08"/>
+        <seg type="column" xml:id="u013L08">孝之子之噫〖己〗□〔〖メ〗〕不忠不孝ノ〖ミ〗ナラズ而人</seg>
+        <pb n="014" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p14"/>
+        <lb n="014R01"/>
+        <seg type="column" xml:id="u014R01">之臣子ヲ〖メ〗不忠不孝ナラシムル者其之ヲ何</seg>
+        <lb n="014R02"/>
+        <seg type="column" xml:id="u014R02">ニトカイワン哉ト医者其深思謂</seg>
+        <lb n="014R03"/>
+        <seg type="column" xml:id="u014R03">七段</seg>
+        <lb n="014R04"/>
+        <seg type="column" xml:id="u014R04">一近世之俗古方医〔ヲ〕畏怖スルヿ猶苛令酷</seg>
+        <lb n="014R05"/>
+        <seg type="column" xml:id="u014R05">吏ノ如〔シ〕人ヲ〖メ〗古方酖毒ト言ハシムル〔ニ〕至ル懐</seg>
+        <lb n="014R06"/>
+        <seg type="column" xml:id="u014R06">フヘカラザルナリ〖妄〗言フ者ノ罪〔ニ〕アラズ医タル者罪</seg>
+        <lb n="014R07"/>
+        <seg type="column" xml:id="u014R07">ナリ狼疾之徒〔ヲ〕古方ヲ〖號〗称スレ〖𪜈〗亦丸散〔ヲ〕</seg>
+        <lb n="014R08"/>
+        <seg type="column" xml:id="u014R08">用〔ル〕ノ法ヲ不知〖メ〗妄用謬投〖メ〗日〔ニ〕〖以〗夫ノ人之</seg>
+        <lb n="014R09"/>
+        <seg type="column" xml:id="u014R09">子ヲ賊フ世俗ノ怖〔レ〕職〔ト〖メ〗〕是之〔ニ〕由ル姑〖ク〗其一ヲ</seg>
+        <lb n="014L01"/>
+        <seg type="column" xml:id="u014L01">挙〔アケ〕ン彼ノ大便閉ノ若〔キ〕ハ則紫〖円〗〖承〗〖気〗之是ナリ</seg>
+        <lb n="014L02"/>
+        <seg type="column" xml:id="u014L02">夫紫〖円〗〖承〗〖気〗豈便ヲ下スノ方ナラ〖ン〗乎自〔ラ〕</seg>
+        <lb n="014L03"/>
+        <seg type="column" xml:id="u014L03">其證アル耳夫方證一〔タヒ〕違ハ病者遂〔ニ〕不起</seg>
+        <lb n="014L04"/>
+        <seg type="column" xml:id="u014L04">世俗之怖〔レ〕有〔レ〕由ナリ抑疾医之道タルヤ萬</seg>
+        <lb n="014L05"/>
+        <seg type="column" xml:id="u014L05">病唯一毒ナレハ其毒ノ所在ヲ視〔テ〕藥ヲ與〔フ〕ナリ</seg>
+        <lb n="014L06"/>
+        <seg type="column" xml:id="u014L06">凡ソ藥皆毒ナレハ毒ヲ用〔テ〕病毒ヲ攻〔ム〕瞑眩</seg>
+        <lb n="014L07"/>
+        <seg type="column" xml:id="u014L07">スル所以〖之〗是故病毒瞑眩スル時汗〖剤〗〔ニ〕アラサ</seg>
+        <lb n="014L08"/>
+        <seg type="column" xml:id="u014L08">ス〖メ〗汗〔シ〕吐〖剤〗〔ニ〕アラス〖メ〗吐〔シ〕下剤〔ニ〕アラス〖メ〗下リ</seg>
+        <pb n="015" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p15"/>
+        <lb n="015R01"/>
+        <seg type="column" xml:id="u015R01">而後其病愈ルモノハ藥其毒〔ニ〕瞑眩スレハナリ巴</seg>
+        <lb n="015R02"/>
+        <seg type="column" xml:id="u015R02">豆大黄耳〖逐〗ト雖可攻毒ナキ時ハ其効ナシ然〔ニ〕其</seg>
+        <lb n="015R03"/>
+        <seg type="column" xml:id="u015R03">瞑眩ヲ恐〔テ〕不〔レ〕服者亦如何〔ニモ〕スルヿナシ我今</seg>
+        <lb n="015R04"/>
+        <seg type="column" xml:id="u015R04">仲景之方〔ヲ〕以一二ノ例ヲ舉〔ン〕夫桔梗白散之</seg>
+        <lb n="015R05"/>
+        <seg type="column" xml:id="u015R05">法曰強人〔ハ〕飲〔〖ト〗〕服〔二〕半錢匕〔一〕羸者減〔レ〕之又曰若</seg>
+        <lb n="015R06"/>
+        <seg type="column" xml:id="u015R06">下多不〔レ〕止冷水一杯〔ヲ〕飲則定〔ト〕走馬湯法曰</seg>
+        <lb n="015R07"/>
+        <seg type="column" xml:id="u015R07">老少量〔レ〕之九痛丸法曰強人初服〔二〕三丸〔一〕日</seg>
+        <lb n="015R08"/>
+        <seg type="column" xml:id="u015R08">三服弱者二丸但備急〖囙〗最〔モ〕其急卒之病</seg>
+        <lb n="015L01"/>
+        <seg type="column" xml:id="u015L01">備而其服法老少強弱〔ヲ〕量ヿナキ者何ヤ曰</seg>
+        <lb n="015L02"/>
+        <seg type="column" xml:id="u015L02">此方〔ハ〕最〔モ〕其急卒之病〔ニ〕備ルトキハ其服法必</seg>
+        <lb n="015L03"/>
+        <seg type="column" xml:id="u015L03">老少強弱〔ヲ〕不〔レ〕量ナリ夫病苟急卒〔ニ〕至〔ル〕時〔ハ〕豈老</seg>
+        <lb n="015L04"/>
+        <seg type="column" xml:id="u015L04">少強弱ヲ量〔ルニ〕遑アランヤ宜其毒ノ淺深輕重</seg>
+        <lb n="015L05"/>
+        <seg type="column" xml:id="u015L05">ニ隨〔テ〕可〔レ〕治〔レ〕之耳彼走馬湯白散ノ證却〔テ〕備急</seg>
+        <lb n="015L06"/>
+        <seg type="column" xml:id="u015L06">圓之證ヨリ急ナリ然ルニ今其老少強弱ヲ量ト</seg>
+        <lb n="015L07"/>
+        <seg type="column" xml:id="u015L07">云者恐ハ仲景之意〔ニ〕非ザルナリ蓋〔シ〕仲景之病ヲ</seg>
+        <lb n="015L08"/>
+        <seg type="column" xml:id="u015L08">治〔ル〕ヤ唯其證〔ニ〕隨〔テ〕治之故其證重時ハ方亦多</seg>
+        <pb n="016" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p16"/>
+        <lb n="016R01"/>
+        <seg type="column" xml:id="u016R01">服〔レ〕之其證輕〖氏〗ハ方亦少ク服〔レ〕之故強人〔ト〕雖其</seg>
+        <lb n="016R02"/>
+        <seg type="column" xml:id="u016R02">證輕〖氏〗ハ方又隨少服〔レ〕之羸者〔ト〕雖亦其證重</seg>
+        <lb n="016R03"/>
+        <seg type="column" xml:id="u016R03">ハ方亦隨〔テ〕多服〔レ〕之是仲景證〔ニ〕隨之ヲ治之法</seg>
+        <lb n="016R04"/>
+        <seg type="column" xml:id="u016R04">ナリ何必羸者弱者減之強人多服〔レ〕之ヤ所謂</seg>
+        <lb n="016R05"/>
+        <seg type="column" xml:id="u016R05">老少強弱〔ヲ〕量〔ル〕者〔ハ〕是唯粗工ノタメニ其戒ヲ〖乘〗〔〖ル〗〕</seg>
+        <lb n="016R06"/>
+        <seg type="column" xml:id="u016R06">者乎医之守〔レ〕之慎〔レ〕之至ナリ彼之冷水〔ヲ〕飲其</seg>
+        <lb n="016R07"/>
+        <seg type="column" xml:id="u016R07">下多者ヲ止〔ルニ〕至〔ハ〕最〔モ〕是後人之巴豆ヲ恐〔モ〕之</seg>
+        <lb n="016R08"/>
+        <seg type="column" xml:id="u016R08">言其妄添亦可知已凡藥ヲ恐者病ヲ恐〔ル〕ヿヲ</seg>
+        <lb n="016L01"/>
+        <seg type="column" xml:id="u016L01">不知モノナリ病ヲ恐〔ル〕ヿヲ不知者則病得〔テ〕治ス</seg>
+        <lb n="016L02"/>
+        <seg type="column" xml:id="u016L02">ヘカラズ是医者ノ常〔ニ〕病所ナリ今ヤ〖不〗然医〔ト〕〖メ〗</seg>
+        <lb n="016L03"/>
+        <seg type="column" xml:id="u016L03">藥ヲ恐者アリ是病ヲ治〔ル〕ノ方法ト察病ノ規則</seg>
+        <lb n="016L04"/>
+        <seg type="column" xml:id="u016L04">ヲ不知者ナリ之ヲ如何〔ニ〕モスルナキ而已夫病人ノ医</seg>
+        <lb n="016L05"/>
+        <seg type="column" xml:id="u016L05">ヲ恐〔ル〕ヤ其医ノ藥ヲ恐レ是医己〔レ〕之ヲ恐〔ル〕ノ</seg>
+        <lb n="016L06"/>
+        <seg type="column" xml:id="u016L06">藥ヲ施セハナリ是他ナシ夫医其察病ノ規則ト</seg>
+        <lb n="016L07"/>
+        <seg type="column" xml:id="u016L07">治病ノ方法トヲ不知〖メ〗己之ヲ恐ルノ藥ヲ施〔シ〕</seg>
+        <lb n="016L08"/>
+        <seg type="column" xml:id="u016L08">ト欲〔シ〕ハナリ可勝嘆哉鳴呼医〔ト〕〖メ〗猶且ツ之ヲ恐</seg>
+        <pb n="017" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p17"/>
+        <lb n="017R01"/>
+        <seg type="column" xml:id="u017R01">病人豈之ヲ恐〔ヲソル〕レサランヤ此天下古今ノ通病</seg>
+        <lb n="017R02"/>
+        <seg type="column" xml:id="u017R02">ニ〖メ〗巴豆ヲ及〔ヒ〕諸藥ヲ恐〔ル〕所以ノ者ハ之レカ爲メ</seg>
+        <lb n="017R03"/>
+        <seg type="column" xml:id="u017R03">ノ故ナリ夫苟其證有〔テ〕其藥ヲ服スニ又何ノ</seg>
+        <lb n="017R04"/>
+        <seg type="column" xml:id="u017R04">恐レカ之有ン苟其證無〖メ〗其藥ヲ施サハ則百藥</seg>
+        <lb n="017R05"/>
+        <seg type="column" xml:id="u017R05">恐〔ル〕ヘシ又何ソ獨リ巴豆ノミ之恐レンヤ</seg>
+        <lb n="017R06"/>
+        <seg type="column" xml:id="u017R06">八段</seg>
+        <lb n="017R07"/>
+        <seg type="column" xml:id="u017R07">一近世宋元之餘唾ヲ〖餂〗ルモノ古方氏ト仇視ヲ爲〔ス〕</seg>
+        <lb n="017R08"/>
+        <seg type="column" xml:id="u017R08">ヿ何ノ謂ソヤ是疾医道ヲ不知ノ〖弊〗ナリ彼專</seg>
+        <lb n="017R09"/>
+        <seg type="column" xml:id="u017R09">老少強弱ヲ量リ〖須〗ク元氣ヲ補〔ヒ〕内証ヲ調</seg>
+        <lb n="017L01"/>
+        <seg type="column" xml:id="u017L01">而後病氣可治〔ト〕病家又信之ヲ服之荏</seg>
+        <lb n="017L02"/>
+        <seg type="column" xml:id="u017L02">苒〔ト〕〖メ〗其病不愈遂〔ニ〕危城至ラシム偶古方氏</seg>
+        <lb n="017L03"/>
+        <seg type="column" xml:id="u017L03">ト医談〔ニ〕及ハ己〔カ〕術ノ拙キヿヲ不〔レ〕恥反〔テ〕古方</seg>
+        <lb n="017L04"/>
+        <seg type="column" xml:id="u017L04">氏ヲ誹謗セリ因〔テ〕孤陋ヲ飾リ踵ヲ縉紳</seg>
+        <lb n="017L05"/>
+        <seg type="column" xml:id="u017L05">ニ企〔テ〕華言巧語俗耳〔ニ〕聒ク賤技ヲ衒〔ニ〕タメ</seg>
+        <lb n="017L06"/>
+        <seg type="column" xml:id="u017L06">ニ長沙ヲ摘疵セルヿ誠〔ニ〕医道之大罪人ナリ是</seg>
+        <lb n="017L07"/>
+        <seg type="column" xml:id="u017L07">疾医家之長ク大息スル所以ナリ古方必シモ</seg>
+        <lb n="017L08"/>
+        <seg type="column" xml:id="u017L08">攻擊ナラズ必シモ毒藥ナラズ人彼ノ似而非</seg>
+        <pb n="018" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p18"/>
+        <lb n="018R01"/>
+        <seg type="column" xml:id="u018R01">ナル者ヲ以長沙ヲ疑乃〔シ〕〖齏〗ヲ吹〔テ〕食ヲ廢スルノ</seg>
+        <lb n="018R02"/>
+        <seg type="column" xml:id="u018R02">倫耳古昔周室ノ天下ヲ有〔テ〕ルヤ周公百官ヲ立</seg>
+        <lb n="018R03"/>
+        <seg type="column" xml:id="u018R03">テ医師ノ職ヲ置キ是ヲ天官冢宰〔ニ〕列〔メ〕掌〔二〕疾</seg>
+        <lb n="018R04"/>
+        <seg type="column" xml:id="u018R04">病〔一〕是ヲ疾病医トス爾來タ医緩医和長桑扁</seg>
+        <lb n="018R05"/>
+        <seg type="column" xml:id="u018R05">鵲ノ徒ヲ皆疾医ノ術ヲ脩〔テ〕以當世〔ニ〕名アリ然</seg>
+        <lb n="018R06"/>
+        <seg type="column" xml:id="u018R06">〖成〗書ノ以テ後人〔ニ〕刑ルヘキ者有ル〖ニ〗非〔シハ〕其傳泯〔ヒタリ〕</seg>
+        <lb n="018R07"/>
+        <seg type="column" xml:id="u018R07">余竊〔ニ〕之惜ム漢興ル〔ニ〕及〔テ〕獨仲景氏ナル哉其</seg>
+        <lb n="018R08"/>
+        <seg type="column" xml:id="u018R08">著書スル所傷寒ヲ以〔テ〕家〔ニ〕名アリト雖其實〔ハ〕</seg>
+        <lb n="018L01"/>
+        <seg type="column" xml:id="u018L01">百病ノ治方皆斯〔ニ〕備レリ余嘗〔テ〕以爲〔ク〕軒岐ヨリ</seg>
+        <lb n="018L02"/>
+        <seg type="column" xml:id="u018L02">下方〔ニ〕仲景〔ニ〕至〔リ〕妙古今〔ニ〕絶ストイフヘシ降〔テ〕魏晋</seg>
+        <lb n="018L03"/>
+        <seg type="column" xml:id="u018L03">ヨリ刀圭〔ヲ〕執〔テ〕世〔ニ〕立〔ツ〕モノ無慮〔テ〕十數家其能〔ク〕仲</seg>
+        <lb n="018L04"/>
+        <seg type="column" xml:id="u018L04">景〔ヲ〕爲〔ル〕モノ僅〔モ〕ト〖メ〗致ヘツ〖ラ〗シ夫仲景ノ方タルヤ</seg>
+        <lb n="018L05"/>
+        <seg type="column" xml:id="u018L05">氣血〔ヲ〕調和〔シ〕水滯〔ヲ〕發〖滌〗〔シ〕後世ノ医方ノ名〔ヲ〕温</seg>
+        <lb n="018L06"/>
+        <seg type="column" xml:id="u018L06">補〔ニ〕假而攻劇ナルカ若〔キ〕ニアラズ故之ヲ其毒劇甚</seg>
+        <lb n="018L07"/>
+        <seg type="column" xml:id="u018L07">ナル者〔ニ〕試〔ニ〕方證相對スト雖往々或不治モノ有リ其</seg>
+        <lb n="018L08"/>
+        <seg type="column" xml:id="u018L08">證四ツ〖正〗ヲ一曰毒胸腹〔ニ〕迫〔テ〕急痛或卒暴死ント</seg>
+        <pb n="019" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p19"/>
+        <lb n="019R01"/>
+        <seg type="column" xml:id="u019R01">欲〔ル〕モノ二曰惡毒胸膈〔ニ〕根〔シ〕而其瘀血少腹〔ニ〕聚</seg>
+        <lb n="019R02"/>
+        <seg type="column" xml:id="u019R02">走〔テ〕頭面四支前後ノ陰〔ニ〕發出〔シ〕テ腫痛腐〖爛〗筋</seg>
+        <lb n="019R03"/>
+        <seg type="column" xml:id="u019R03">骨疼痛ヲ作スモノ三曰毒胸腹〔ニ〕結〔シ〕而陳久治</seg>
+        <lb n="019R04"/>
+        <seg type="column" xml:id="u019R04">難モノ四曰水毒胸腹〔ニ〕留滯シテ背脚足〔ニ〕及〔テ〕医</seg>
+        <lb n="019R05"/>
+        <seg type="column" xml:id="u019R05">ノ利スト雖續〔テ〕之〔〖ヲ〗〕アルモノ是ナリ此ノ四證ノ者ハ</seg>
+        <lb n="019R06"/>
+        <seg type="column" xml:id="u019R06">其尤難治ノ者〔ニ〕〖メ〗之ヲ能〔ク〕治スルモノハ古方氏〔ニ〕非</seg>
+        <lb n="019R07"/>
+        <seg type="column" xml:id="u019R07">レバ決〖メ〗不能ナリ然〔ルニ〕人蔘ヲ以元氣ヲ補〔フ〕トハ鳴</seg>
+        <lb n="019R08"/>
+        <seg type="column" xml:id="u019R08">呼悲〔ム〕ヘキ哉人ノ惑〔ル〕ヿヤ所謂元氣天地根元之</seg>
+        <lb n="019L01"/>
+        <seg type="column" xml:id="u019L01">一氣ナリ動〔テ〕陽トナリ静〔ニ〕〖メ〗陰トナリ陰陽妙合〔〖メ〗〕斯</seg>
+        <lb n="019L02"/>
+        <seg type="column" xml:id="u019L02">ニ萬物〔ヲ〕生〔ス〕其主宰〔ヲ〕命〖メ〗造化之神トイフナリ而</seg>
+        <lb n="019L03"/>
+        <seg type="column" xml:id="u019L03">人ハ者造化ノ神〔ニ〕アラズ故〔ニ〕人人ヲ生スヿアタハズ況ヤ</seg>
+        <lb n="019L04"/>
+        <seg type="column" xml:id="u019L04">元氣〔ニ〕於〔テ〕ヲヤ夫人ノ元氣ヤ免身ノ初メ稟以</seg>
+        <lb n="019L05"/>
+        <seg type="column" xml:id="u019L05">生スル所医家所謂先天ノ氣ナリ之ヲ養フ〔ニ〕穀肉</seg>
+        <lb n="019L06"/>
+        <seg type="column" xml:id="u019L06">果菜ヲ以〔テ〕スル所謂後天ノ氣ナリ然ト雖元</seg>
+        <lb n="019L07"/>
+        <seg type="column" xml:id="u019L07">氣ノ説聖人言ズ故〔ニ〕經典〔ニ〕載ズ戰國以降始此</seg>
+        <lb n="019L08"/>
+        <seg type="column" xml:id="u019L08">言アリ鶡冠子曰天地元氣〔ニ〕成〔ル〕董仲舒春秋</seg>
+        <pb n="020" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p20"/>
+        <lb n="020R01"/>
+        <seg type="column" xml:id="u020R01">繁露曰王正トキハ元氣和順ス揚雄解嘲〔ニ〕曰夫</seg>
+        <lb n="020R02"/>
+        <seg type="column" xml:id="u020R02">氣元氣ヲ含孔安國虞書ノ註曰〖昌〗天天ハ元</seg>
+        <lb n="020R03"/>
+        <seg type="column" xml:id="u020R03">氣廣大ナルヲ謂漢書律暦志曰大極元氣函</seg>
+        <lb n="020R04"/>
+        <seg type="column" xml:id="u020R04">メ一ト爲〔ル〕班固〔カ〕東都ノ賦〔ニ〕曰烟煴ヲ降〔メ〕元氣ヲ調〔フ〕</seg>
+        <lb n="020R05"/>
+        <seg type="column" xml:id="u020R05">ト此ノ數多ノモノハ皆天地ノ元氣〔ニ〕〖メ〗人之元氣〔ニ〕非</seg>
+        <lb n="020R06"/>
+        <seg type="column" xml:id="u020R06">素問曰天ノ大氣之ヲ挙〔ク〕言コヽロハ地ヲ中〔ニ〕繋テ</seg>
+        <lb n="020R07"/>
+        <seg type="column" xml:id="u020R07">墜ザルナリ又曰三焦ハ元氣ノ別使ト皮膚毫毛</seg>
+        <lb n="020R08"/>
+        <seg type="column" xml:id="u020R08">ノ末ハ温暖ノ氣ヲ言〔フ〕ナリ此猶〔ヲ〕言フヘキカ如〔シ〕然〔モ〕論</seg>
+        <lb n="020L01"/>
+        <seg type="column" xml:id="u020L01">説ノ言ナリ疾医〔ニ〕於〔テ〕何ノ益之有〔ン〕又曰精〔ヲ〕養</seg>
+        <lb n="020L02"/>
+        <seg type="column" xml:id="u020L02">ニ穀肉菓菜以スル是〔レ〕古之道ナリ未〔タ〕草根木皮以人</seg>
+        <lb n="020L03"/>
+        <seg type="column" xml:id="u020L03">ノ元氣ヲ養ヿヲ聞〔ズ〕蓋〔シ〕其説家ヨリ出リ道家雅</seg>
+        <lb n="020L04"/>
+        <seg type="column" xml:id="u020L04">ニ言〔フ〕所延命長壽故〔ニ〕元氣〔ヲ〕立〔テ〕以極〔ト〕ス秦漢ヨリ</seg>
+        <lb n="020L05"/>
+        <seg type="column" xml:id="u020L05">以降道家隆盛〔ニ〕〖メ〗陰陽五行元氣ノ説蔓延</seg>
+        <lb n="020L06"/>
+        <seg type="column" xml:id="u020L06">ト〖メ〗芟〔ル〕ヘカラズ医道ノ淫〖晦〗職〔ト〕〖メ〗此〔レ〕之〔ニ〕由〔ル〕豈歎セサル</seg>
+        <lb n="020L07"/>
+        <seg type="column" xml:id="u020L07">可〔ン〕ヤ夫〔レ〕医術ハ人事ナリ元氣ハ天事ナリ故〔ニ〕仲景</seg>
+        <lb n="020L08"/>
+        <seg type="column" xml:id="u020L08">不言乎養精穀肉菓菜以而人多ノ元氣ヲ</seg>
+        <pb n="021" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p21"/>
+        <lb n="021R01"/>
+        <seg type="column" xml:id="u021R01">養ヿヲ未〔タ〕嘗之ヲ言ヿアラズ此〔ニ〕由〔テ〕之ヲ觀〔レ〕バ其元</seg>
+        <lb n="021R02"/>
+        <seg type="column" xml:id="u021R02">氣ヲ養フトハ後世ナリ徒フベカラズ</seg>
+        <lb n="021R03"/>
+        <seg type="column" xml:id="u021R03">九段</seg>
+        <lb n="021R04"/>
+        <seg type="column" xml:id="u021R04">一医〔ハ〕則掌疾病ノ職〔ナリ〕死生〔ハ〕則天之所〔レ〕司也故死</seg>
+        <lb n="021R05"/>
+        <seg type="column" xml:id="u021R05">生医ノ知所〔ニ〕非ス〔ト〕是故死生有命トイヘリ扁鵲モ</seg>
+        <lb n="021R06"/>
+        <seg type="column" xml:id="u021R06">越人能〔ク〕死セル人〔ヲ〕生〔ニ〕非〔ス〕將生〔ク〕ヘキ者ヲ〖メ〗之〔ヲ〕起〔タ〕シム耳</seg>
+        <lb n="021R07"/>
+        <seg type="column" xml:id="u021R07">ト夫〔レ〕扁鵲〔ト〕雖死セル人ヲ生〔ス〕ヿ不能〔ハ〕夫之命〔ナレハ〕</seg>
+        <lb n="021R08"/>
+        <seg type="column" xml:id="u021R08">也病人ヲ〖メ〗方證相對スル藥〔ヲ〕與テ病〔テ〕死スルハ此</seg>
+        <lb n="021L01"/>
+        <seg type="column" xml:id="u021L01">命ナリト知ベシ天命豈医藥以致〔シ〕易〔ン〕ヤ雖然病</seg>
+        <lb n="021L02"/>
+        <seg type="column" xml:id="u021L02">人服藥ヲ肯ニセズ方證相對藥ヲ與フド雖藥用</seg>
+        <lb n="021L03"/>
+        <seg type="column" xml:id="u021L03">等閑〔ニ〕イタシ及〔ヒ〕不飲〔ニ〕用〔ヒシ〕ト云ヒ陰〔ニ〕餘ノ藥ヲ用〔ル〕者</seg>
+        <lb n="021L04"/>
+        <seg type="column" xml:id="u021L04">アリ其如此ノ者病〔テ〕死スルハ医ノ咎〔ニ〕非〔ズ〕夫聖人〔ハ〕命</seg>
+        <lb n="021L05"/>
+        <seg type="column" xml:id="u021L05">ヲ知リ哲人〔ハ〕機ヲ知〔ルト〕苟命〔ヲ〕知バ不〔レ〕惑機ヲ知〔レ〕ハ不</seg>
+        <lb n="021L06"/>
+        <seg type="column" xml:id="u021L06">迷而天ヲモ怨〔ウラミ〕ズ人ヲモ尤メズ其藥ヲ與〔テ〕以天年〔ヲ〕終〔フ〕</seg>
+        <lb n="021L07"/>
+        <seg type="column" xml:id="u021L07">豈憂フ可〔ン〕ヤ亦怨〔ム〕可〔ン〕ヤ</seg>
+        <lb n="021L08"/>
+        <seg type="column" xml:id="u021L08">十段</seg>
+        <lb n="021L09"/>
+        <seg type="column" xml:id="u021L09">一或問曰足下父祖ヨリ東垣丹溪ヲ宗〔ト〕〖メ〗後世〔ヲ〕以</seg>
+        <pb n="022" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p22"/>
+        <lb n="022R01"/>
+        <seg type="column" xml:id="u022R01">名アリ然〔ニ〕今祖傳ヲ廢〖メ〗東洞ヲ行フハ疑ラクハ不</seg>
+        <lb n="022R02"/>
+        <seg type="column" xml:id="u022R02">孝〔ニ〕非サルヤ答曰嗟此何ノ言ソヤ是不〔レ〕學者之</seg>
+        <lb n="022R03"/>
+        <seg type="column" xml:id="u022R03">之ナリ夫〔レ〕医之道扁鵲没〖メ〗以來獨リ張仲景其</seg>
+        <lb n="022R04"/>
+        <seg type="column" xml:id="u022R04">傳ヲ得〔テ〕此ヲ世〔ニ〕傳フト雖〔モ〕亦其傳〖泯〗ヒタリ於〔レ〕是</seg>
+        <lb n="022R05"/>
+        <seg type="column" xml:id="u022R05">古疾医之道絶〔テ〕久〔シ〕キヿ既〔ニ〕二千載〔ニ〕及リ具</seg>
+        <lb n="022R06"/>
+        <seg type="column" xml:id="u022R06">古ノ名医其數枚挙シカタシ然〔レ〕〖氏〗皆各見識殊〔ニ〕</seg>
+        <lb n="022R07"/>
+        <seg type="column" xml:id="u022R07">治方〔モ〕亦異ナリ〔曰〕於〔レ〕是医道ノ習譬ハ吾人如〔レ〕面定</seg>
+        <lb n="022R08"/>
+        <seg type="column" xml:id="u022R08">準ナキヿ如〔レ〕此是其正法ヲ不知〔ニ〕於〔ル〕故耳彼ノ東垣</seg>
+        <lb n="022L01"/>
+        <seg type="column" xml:id="u022L01">丹溪ハ素靈〔ヲ〕以自己ノ見識〔ヲ〕立一家〔ヲ〕建立〔〖メ〗〕當世〔ニ〕</seg>
+        <lb n="022L02"/>
+        <seg type="column" xml:id="u022L02">名アリ〔ト〕雖皆臆度〔ニ〕〖メ〗此〔ヲ〕徴スル〔ニ〕一モ徴スヘキノ方ナシ余〔モ〕父</seg>
+        <lb n="022L03"/>
+        <seg type="column" xml:id="u022L03">祖ノ業〔ヲ〕受〔テ〕自〔レ〕幼之〔ヲ〕以屢病人〔ヲ〕噯フト雖固ヨリ其</seg>
+        <lb n="022L04"/>
+        <seg type="column" xml:id="u022L04">正法〔ニ〕非〔ラ〕サレバ病〔ヲ〕治〔ル〕ヿ不能於〔レ〕是謹〔テ〕東洞翁之</seg>
+        <lb n="022L05"/>
+        <seg type="column" xml:id="u022L05">教〔ヲ〕奉〖メ〗試〔レ〕之十人ハ十人ナカラ百人ハ百人ナカラ響</seg>
+        <lb n="022L06"/>
+        <seg type="column" xml:id="u022L06">之音〔ニ〕應スルガ如〔シ〕始東洞翁之人ヲ不〔レ〕欺ヿヲ知〔テ〕萬</seg>
+        <lb n="022L07"/>
+        <seg type="column" xml:id="u022L07">病唯一毒ノ道〔ヲ〕得タリ是故祖傳〔ハ〕勿論後世之方</seg>
+        <lb n="022L08"/>
+        <seg type="column" xml:id="u022L08">書今用〔ル〕ニ不〔レ〕及傷寒論一部〔ヲ〕用治療〔ニ〕事足〔レリ〕〔□〕</seg>
+        <pb n="023" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p23"/>
+        <lb n="023R01"/>
+        <seg type="column" xml:id="u023R01">苟〔モ〕吾不正之術〔ヲ〕以祖傳ヲ廢セハ是不孝ナリ然〔ニ〕</seg>
+        <lb n="023R02"/>
+        <seg type="column" xml:id="u023R02">正道ノ道〔ヲ〕得〔テ〕其業〔ヲ〕行フ〔ニ〕何〔ソ〕以不孝トス可〔ン〕ヤ</seg>
+        <lb n="023R03"/>
+        <seg type="column" xml:id="u023R03">古昔飛耳長目ト云〔テ〕耳〔ヲ〕賤〔メ〕目〔ヲ〕貴〔ヒ〕眼〔ヲ〕萬卷ノ書</seg>
+        <lb n="023R04"/>
+        <seg type="column" xml:id="u023R04">ニ曬〔シ〕實義〔ヲ〕求〔テ〕古人ノ書〔ヲ〕〖看〗破スル時ハ自ラ其義判〖リ〗</seg>
+        <lb n="023R05"/>
+        <seg type="column" xml:id="u023R05">然タリ惜哉人其ノ義〔ヲ〕不〔二〕□知〔一〕モノハ是皆古人</seg>
+        <lb n="023R06"/>
+        <seg type="column" xml:id="u023R06">之糟粕〔ニ〕狂酔〖メ〗其實義ヲ不〔レ〕知故也悲哉</seg>
+        <lb n="023R07"/>
+        <seg type="column" xml:id="u023R07">十一段</seg>
+        <lb n="023R08"/>
+        <seg type="column" xml:id="u023R08">一琴山曰先師嘗謂〔レ〕余曰吾言疾醫之道ヲ唱</seg>
+        <lb n="023R09"/>
+        <seg type="column" xml:id="u023R09">〔テ〕ヨリ今〔ニ〕數十年我カ門〔ニ〕遊ノ士數百人〔ニ〕下ラズ然〔ト〕</seg>
+        <lb n="023L01"/>
+        <seg type="column" xml:id="u023L01">雖傳方之〔人〕有〔テ〕而〔〖メ〗〕傳道之人無〔シ〕吾子其勉〔レ〕旃</seg>
+        <lb n="023L02"/>
+        <seg type="column" xml:id="u023L02">今先師〔ヲ〕辞〖メ〗ヨリ茲〔ニ〕二十年余嘗知〔ル〕業〔ヲ〕東洞之</seg>
+        <lb n="023L03"/>
+        <seg type="column" xml:id="u023L03">塾〔ニ〕受者亦數十人〔ニ〕不〔レ〕下余又其人〔ヲ〕見〔ニ〕一人〔モ〕先</seg>
+        <lb n="023L04"/>
+        <seg type="column" xml:id="u023L04">師之医〔ヲ〕不〔レ〕口者ナシ然〔レモ〕未〔タ〕嘗先師之本旨〔ヲ〕得者</seg>
+        <lb n="023L05"/>
+        <seg type="column" xml:id="u023L05">有ヿヲ聞ズ若〔シ〕其人アルモ亦或ハ專下劑〔ニ〕長〔ス〕ル者有或ハ</seg>
+        <lb n="023L06"/>
+        <seg type="column" xml:id="u023L06">純〔ラ〕家塾方〔ヲ〕執〔ル〕者アリ或二三仲景之方〔ヲ〕執〔テ〕七</seg>
+        <lb n="023L07"/>
+        <seg type="column" xml:id="u023L07">八唐宋之方〔ヲ〕取〔ル〕者アリ或己〔カ〕臆〔ヲ〕取〔テ〕東洞之教〔ニ〕</seg>
+        <lb n="023L08"/>
+        <seg type="column" xml:id="u023L08">負〔ク〕者アリ或ハ學其ノ力無〔ク〕業其術無〔ク〕言〖今〗〖孟〗執〔ル〕ト</seg>
+        <pb n="024" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p24"/>
+        <lb n="024R01"/>
+        <seg type="column" xml:id="u024R01">稱スル者アリ其次ハ或一端東洞之教〔ヲ〕奉〔ト〕稱〖メ〗終〔ニ〕後世</seg>
+        <lb n="024R02"/>
+        <seg type="column" xml:id="u024R02">ノ方ヲ行フ者アリ或東洞之教言〔ニ〕偏〔ニ〕〖メ〗全〔〖ヲ〗〕不〔レ〕知謂</seg>
+        <lb n="024R03"/>
+        <seg type="column" xml:id="u024R03">フ者アリ或東洞之術痼疾〔ニ〕便〔ニ〕〖メ〗卒病〔ニ〕不宜ト謂フ者有</seg>
+        <lb n="024R04"/>
+        <seg type="column" xml:id="u024R04">如〔レ〕此ハ抑〔モ〕未ナリ以歯牙〔ニ〕掛〔ルニ〕不足夫我藩〔ヲ〕以推〔ニレ〕之</seg>
+        <lb n="024R05"/>
+        <seg type="column" xml:id="u024R05">海内皆是ナリ余〔カ〕所〔レ〕見以推〔レ〕之余未見〔サル〕所亦然リ</seg>
+        <lb n="024R06"/>
+        <seg type="column" xml:id="u024R06">是余長ク大息スル所ナリ惡〔レ〕之是皆東洞之教ヲ奉</seg>
+        <lb n="024R07"/>
+        <seg type="column" xml:id="u024R07">スト曰〔ト〕雖〔モ〕亦實〔ニ〕仲景之書〔ヲ〕讀〔ム〕ヿ能ザル者ナリ可勝</seg>
+        <lb n="024R08"/>
+        <seg type="column" xml:id="u024R08">嘆哉鳴呼仲景之方法者之〔ヲ〕執〔リ〕之〔ヲ〕知〔トキハ〕〖疑〗〔レ之〖ヲ〗〕</seg>
+        <lb n="024L01"/>
+        <seg type="column" xml:id="u024L01">爲サルヿアタワズ之〔ヲ〕爲サルヿアタハザル者〔ハ〕知〔レ〕之者也之ヲ</seg>
+        <lb n="024L02"/>
+        <seg type="column" xml:id="u024L02">爲ヿ不〔レ〕能モノハ不〔レ〕知之者〖也〗先師没後仲景之方</seg>
+        <lb n="024L03"/>
+        <seg type="column" xml:id="u024L03">法熄〔ム〕矣是余〔カ〕之勤勉労〖劬〗スル所以之者ナリト</seg>
+        <lb n="024L04"/>
+        <seg type="column" xml:id="u024L04">誠〔ニ〕可不歎哉夫〔レ〕東洞之教〔ハ〕仲景氏之術〔ヲ〕修</seg>
+        <lb n="024L05"/>
+        <seg type="column" xml:id="u024L05">テ方〔ニ〕加減セズ藥〔ニ〕出入セズ唯隨其證而治之耳今</seg>
+        <lb n="024L06"/>
+        <seg type="column" xml:id="u024L06">醫タル者不然自憚〔ラ〕ザルノ甚妄意〔ニ〕方〔ニ〕加減〔シ〕藥</seg>
+        <lb n="024L07"/>
+        <seg type="column" xml:id="u024L07">出入〔シ〕自〔ラ〕巧者ナリト以爲リ寧ロ方法之規則〔ル〕ヿヲ知〔シ〕</seg>
+        <lb n="024L08"/>
+        <seg type="column" xml:id="u024L08">ヤ是余カ之所〔レ〕畏ナリ</seg>
+        <pb n="025" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p25"/>
+        <lb n="025R01"/>
+        <seg type="column" xml:id="u025R01">十二段</seg>
+        <lb n="025R02"/>
+        <seg type="column" xml:id="u025R02">一近世之医流〔ヲ〕見〔ニ〕一ツモ碌〔ニ〕タル唐輩〔ニ〕非〔ズ〕ト云ヿナシ</seg>
+        <lb n="025R03"/>
+        <seg type="column" xml:id="u025R03">其治療ノ據〔ル〕所ヲ看〔ルニ〕㐧一衆方規矩或ハ</seg>
+        <lb n="025R04"/>
+        <seg type="column" xml:id="u025R04">師語録或本朝老医傳或医療手引草之</seg>
+        <lb n="025R05"/>
+        <seg type="column" xml:id="u025R05">類ヲ以此ヲ宗ト〖メ〗取行事ナリ㐧二ハ萬病回春</seg>
+        <lb n="025R06"/>
+        <seg type="column" xml:id="u025R06">或壽世保元或医学正傳或瘟疫論等ヲ</seg>
+        <lb n="025R07"/>
+        <seg type="column" xml:id="u025R07">主〔ト〕〖メ〗加〔レ〕之方彙〔ヲ〕以方証〔ヲ〕案〔シ〕自己ノ臆ヲ以專ラ</seg>
+        <lb n="025R08"/>
+        <seg type="column" xml:id="u025R08">藥〔ヲ〕加減〔シ〕此〔ニ〕テ好〔ヒ〕乎惡〔〖ヒ〗〕乎ト日々藥ノ差引ヲ</seg>
+        <lb n="025R09"/>
+        <seg type="column" xml:id="u025R09">ナシ方〔ヲ〕轉〔シ〕色々トユ〖支〗〔ヲ〕付ケ取リ締リ〔〖カ〗〕ナキ療治〔〖ユイ〗〕</seg>
+        <lb n="025L01"/>
+        <seg type="column" xml:id="u025L01">治モノ殆〔ト〕稀ナリ万〔ニ〕一ツ偶其愈者アルハ偶中ト</seg>
+        <lb n="025L02"/>
+        <seg type="column" xml:id="u025L02">云〔テ〕マグレ中リナリ俗〔ニ〕犬ノ蚤〖ヲ〗噛〔ミ〕當ト云フハ是〔ナリ〕</seg>
+        <lb n="025L03"/>
+        <seg type="column" xml:id="u025L03">誠〔ニ〕浅マシキヿナリ吾門〔ニハ〕如此ノ輩ヲ大〔ニ〕笑〔フ〕事〔ナリ〕</seg>
+        <lb n="025L04"/>
+        <seg type="column" xml:id="u025L04">㐧三ハ今都鄙共〔ニ〕蘭学ト云者尤〔ニ〕流行〖メ〗專ラ</seg>
+        <lb n="025L05"/>
+        <seg type="column" xml:id="u025L05">阿蘭陀ノ風ヲ学フナリ蓋〔シ〕外治〔ニ〕於〔テハ〕粗所用〔アリ〕</seg>
+        <lb n="025L06"/>
+        <seg type="column" xml:id="u025L06">ト雖疾医〔ニ〕於ハ何ノ益カアラン好事之族崎陽〔ニ〕</seg>
+        <lb n="025L07"/>
+        <seg type="column" xml:id="u025L07">行〔キ〕譯家ヨリ傳〔ヘ〕来リテ東洞之教ヨリモ勝〔レ〕リト思フ</seg>
+        <lb n="025L08"/>
+        <seg type="column" xml:id="u025L08">〖迂〗ノ甚キヿナリ今之人世上一般〔ニ〕新奇ヲ好ム</seg>
+        <pb n="026" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p26"/>
+        <lb n="026R01"/>
+        <seg type="column" xml:id="u026R01">故〔ニ〕長崎稽古阿蘭陀学抔ト云ハ珎〖リ〗上手</seg>
+        <lb n="026R02"/>
+        <seg type="column" xml:id="u026R02">ノ樣〔ニ〕思〔テ〕我モ人モ彼ノ似非ナル者ヲ知スシテ治療</seg>
+        <lb n="026R03"/>
+        <seg type="column" xml:id="u026R03">ヲ請〔ヒ〕受ケ爲〔レ〕之非命ヲ遂〔ル〕モノ比々ト〖メ〗不〔レ〕少此皆</seg>
+        <lb n="026R04"/>
+        <seg type="column" xml:id="u026R04">世俗新奇〔ニ〕眩〔ル〕カ故ナリ又今ノ世〔ニ〕愚痴ナル者ハ</seg>
+        <lb n="026R05"/>
+        <seg type="column" xml:id="u026R05">良医ヲ擇フヿ〖跡〗ク〖メ〗只陰陽師祈祷者等ノ言ヲ</seg>
+        <lb n="026R06"/>
+        <seg type="column" xml:id="u026R06">專信〖メ〗神水御符ナトヲ惑〔ヲ〕オコシ或ハ神託佛</seg>
+        <lb n="026R07"/>
+        <seg type="column" xml:id="u026R07">嘱ナト云巫覡ノ言ヲ純ラ信用〖メ〗医ヲ換〔ルニ〕至〔ル〕又医ヲ</seg>
+        <lb n="026R08"/>
+        <seg type="column" xml:id="u026R08">擇ブニモ療功ノ能否〔ヲ〕不〔レ〕問或日〔ヲ〕ヱラビ方角ヲ問</seg>
+        <lb n="026L01"/>
+        <seg type="column" xml:id="u026L01">アタラヌ藥ヲ孟浪〔ニ〕用〔テ〕輕〔キ病モ〕重〔ニ〕至ラシム此愚夫愚婦</seg>
+        <lb n="026L02"/>
+        <seg type="column" xml:id="u026L02">ノ所爲皆如此惑ノ甚誠〔ニ〕歎ク可□ヿナリ吾</seg>
+        <lb n="026L03"/>
+        <seg type="column" xml:id="u026L03">東洞先生嘗俗ノ惑〔ヲ〕解〔ン〕爲既〔ニ〕医事或問</seg>
+        <lb n="026L04"/>
+        <seg type="column" xml:id="u026L04">ノ挙アリ其文國字ヲ以諄々ト〖メ〗教誨〔シ〕玉フト</seg>
+        <lb n="026L05"/>
+        <seg type="column" xml:id="u026L05">雖医俗共〔ニ〕不知之又門人鶴冲ナル者己〔ニ〕医断</seg>
+        <lb n="026L06"/>
+        <seg type="column" xml:id="u026L06">ノ作アリト雖医者スラ此ヲ不知況ンヤ俗人〔ニ〕於〔テ〕ヲヤ</seg>
+        <lb n="026L07"/>
+        <seg type="column" xml:id="u026L07">先生嘗古書医言ノ挙有事ハ古昔疾医ノ道</seg>
+        <lb n="026L08"/>
+        <seg type="column" xml:id="u026L08">モ漢〔ニ〕至〔テ〕絶エタル所以〔ヲ〕詳〔ニ〕證據〔ヲ〕挙〔テ〕傷寒論扁</seg>
+        <pb n="027" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p27"/>
+        <lb n="027R01"/>
+        <seg type="column" xml:id="u027R01">鵲仲景ノ遺範〔ニ〕〖メ〗取〔リ〕モ不〔レ〕直聖人之制作〔ヲ〕</seg>
+        <lb n="027R02"/>
+        <seg type="column" xml:id="u027R02">經タル疾医ノ道タルヿヲ始〔テ〕看破〖メ〗二千載絶〔テ〕久</seg>
+        <lb n="027R03"/>
+        <seg type="column" xml:id="u027R03">シキ疾医道ヲ再吾</seg>
+        <lb n="027R04"/>
+        <seg type="column" xml:id="u027R04">東方〔ニ〕弘玉フハ全ク此扁鵲仲景之再来ト謂フ</seg>
+        <lb n="027R05"/>
+        <seg type="column" xml:id="u027R05">可吾カ</seg>
+        <lb n="027R06"/>
+        <seg type="column" xml:id="u027R06">大日本之大幸ト稱ス可〔シ〕嗟呼偉哉冀ハ余</seg>
+        <lb n="027R07"/>
+        <seg type="column" xml:id="u027R07">不佞　東洞翁之教〔ヲ〕奉〖メ〗其道〔ヲ〕天下〔ニ〕弘〔〖シ〗〕</seg>
+        <lb n="027R08"/>
+        <seg type="column" xml:id="u027R08">トスレハ故翁ヲ慕フ者ハ我ヲ慕フ我ヲ慕フ者ハ故</seg>
+        <lb n="027L01"/>
+        <seg type="column" xml:id="u027L01">翁之門人ナリ我門人迚一人モ無〔シ〕庶幾唯〖知〗</seg>
+        <lb n="027L02"/>
+        <seg type="column" xml:id="u027L02">音ヲ待而已曾子曰士以弘毅ナラスンバアル可ラズ</seg>
+        <lb n="027L03"/>
+        <seg type="column" xml:id="u027L03">任重〔〖メ〗〕道遠〔シ〕任以己〔カ〕任〔ト〕ス亦不重乎死而後</seg>
+        <lb n="027L04"/>
+        <seg type="column" xml:id="u027L04">止〔ム〕亦〔タ〕不遠乎ト君子何請不事于此語哉蓋〔シ〕</seg>
+        <lb n="027L05"/>
+        <seg type="column" xml:id="u027L05">篇實〔ニ〕兔園ノ作タリ雖〔モ〕亦疾医之骨髄〔ヲ〕述〔テ〕</seg>
+        <lb n="027L06"/>
+        <seg type="column" xml:id="u027L06">世医ノ肌骨〔ニ〕砭ス若〔シ〕我〔ヲ〕罪スルモノ有〔ラ〕ハ則我何</seg>
+        <lb n="027L07"/>
+        <seg type="column" xml:id="u027L07">敢〔テ〕辞セン我何敢辞セン哉</seg>
+        <pb n="028" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p28"/>
+        <lb n="028R01"/>
+        <seg type="column" xml:id="u028R01">医事解終</seg>
+        <lb n="028R02"/>
+        <seg type="column" xml:id="u028R02">和哥一首</seg>
+        <lb n="028R03"/>
+        <seg type="column" xml:id="u028R03">萬代〔毛〕直〔玖奈留〕道〔遠〕書〔幾〕</seg>
+        <lb n="028R04"/>
+        <seg type="column" xml:id="u028R04">傳〔〖辺〗〕吾〔加〕日〔之〕本〔之〕黎民〔遠〕</seg>
+        <lb n="028R05"/>
+        <seg type="column" xml:id="u028R05">救〔波牟〕</seg>
+        <lb n="028R06"/>
+        <seg type="column" xml:id="u028R06">經照詠之</seg>
+        <pb n="029" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000976/canvas/p29"/>
+      </ab>
+    </body>
+  </text>
+</TEI>
